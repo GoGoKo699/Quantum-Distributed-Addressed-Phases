@@ -1,6 +1,6 @@
 # Combining an addressed sign with a collective phase
 
-The addressed gate and the collective phase can act on the same table qubits. This matters when the two operations share a hardware link. The [companion proof](https://github.com/GoGoKo699/Quantum-Tree-Phase-Compilation/blob/7b787b65de7bd6bb06ea214a59a95b23b14461c0/science/fused-addressed-phase.md) gives the complete circuits and cut converses.
+The addressed gate and the collective phase can act on the same table qubits. This matters when the two operations share a hardware link. The [companion proof](https://github.com/GoGoKo699/Quantum-Tree-Phase-Compilation/blob/eb3c9722ea31f9df3cd1f4db6cfe68d4e03fa348/science/fused-addressed-phase.md) gives the complete circuits and cut converses.
 
 ## Model
 
