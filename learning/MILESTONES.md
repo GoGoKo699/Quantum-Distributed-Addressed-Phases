@@ -200,7 +200,7 @@ The 12 background milestones connect the input registers, classical messages, an
 
 **Central question.** How closely can a limited-entanglement protocol imitate the flat Choi vector?
 
-**Understanding target.** Relate the greatest squared overlap of a rank-limited state to the sum of the largest target Schmidt weights. Apply this cap to every conditional pure state and then to the averaged output.
+**Understanding target.** Relate the greatest squared overlap of a rank-limited state to the sum of the largest target Schmidt weights. Apply this cap to every conditional pure state and then to the averaged output. Apply the same projector test to the nonuniform squared Schmidt weights of the [combined phase](../science/collective-phase-bridge.md#two-address-bits-on-a-four-module-path).
 
 **Prerequisites.** [M06](#m06-local-operations-and-schmidt-number), [M08](#m08-distinguishing-channels-with-a-reference), [M15](#m15-a-flat-schmidt-spectrum).
 
@@ -260,7 +260,7 @@ The 12 background milestones connect the input registers, classical messages, an
 
 **Central question.** Which temporary labels must be erased first to preserve the gate on the native input?
 
-**Understanding target.** Reverse the broadcast, erase its copies, and then reverse the gathering XORs and erase their copies. Explain why the address registers and the local data tables remain in their initial locations with the intended phases.
+**Understanding target.** Reverse the broadcast, erase its copies, and then reverse the gathering XORs and erase their copies. Explain why the address registers and the local data tables remain in their initial locations with the intended phases. In the [one-bit combined compiler](../science/collective-phase-bridge.md#one-address-bit-on-a-tree), trace the X-measurement correction for a bit of a three-bit subtree residue.
 
 **Prerequisites.** [M18](#m18-erasing-a-temporary-label-copy), [M19](#m19-gathering-the-global-address), [M20](#m20-broadcasting-the-address-and-applying-local-signs).
 
@@ -324,7 +324,7 @@ The 12 background milestones connect the input registers, classical messages, an
 
 **Prerequisites.** [M16](#m16-turning-the-schmidt-cap-into-an-error-bound), [M22](#m22-splitting-the-address-by-budget), [M25](#m25-extracting-the-target-channel-weight).
 
-**Conceptual connection.** The same integer bottleneck budget controls both arguments, giving one optimal deterministic channel error at every budget.
+**Conceptual connection.** The same integer bottleneck budget controls both arguments, giving one optimal deterministic channel error at every budget. For the [combined phase](../science/collective-phase-bridge.md#two-address-bits-on-a-four-module-path), compare what the cut probe and routing construction establish about the six-gate optimum.
 
 **Sources.** [Interactive frontier](../science/interactive-tree.md) and [two-module example](WATROUS_BRIDGE.md#one-address-bit-on-two-modules).
 

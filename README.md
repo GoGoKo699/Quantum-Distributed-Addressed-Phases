@@ -4,6 +4,10 @@
 
 Each module holds a $`k`$-qubit address and a table of $`2^k`$ data qubits. The gate XORs the addresses coherently, then applies a sign determined by the parity of the selected data bits across the modules. All input registers stay on their modules and may be entangled with an external reference.
 
+## Sister project
+
+[Quantum Tree Phase Compilation](https://github.com/GoGoKo699/Quantum-Tree-Phase-Compilation) studies a collective Ising phase on the table qubits. The [combined compiler](science/collective-phase-bridge.md) applies both effects using three native link CNOTs per edge for one-bit addresses, saving one or two against serial compilation.
+
 ## Results
 
 On any tree, **$`2k`$ Bell pairs per edge** are necessary and sufficient for exact synthesis. With a hard Bell-pair budget $`b_e`$ on each edge, the compiler attains the optimal half-diamond error
@@ -41,6 +45,7 @@ For **two modules with one simultaneous exchange**, relabel each local table by 
 - [Gate model and resources](science/model.md)
 - [Tree compiler and optimal error](science/interactive-tree.md)
 - [One simultaneous exchange](science/simultaneous-exchange.md)
+- [Combined addressed and collective phases](science/collective-phase-bridge.md)
 - [Learning milestones](learning/MILESTONES.md) and [Watrous bridge](learning/WATROUS_BRIDGE.md)
 
 Run both exact-arithmetic checks with Python 3.
