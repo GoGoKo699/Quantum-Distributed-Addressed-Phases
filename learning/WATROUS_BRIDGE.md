@@ -41,6 +41,12 @@ On a tree, removing an edge divides the modules into two groups. The lower bound
 
 The matching upper bound is a statement about the whole channel. A change of Kraus representation isolates the ideal channel with weight $`2^{b-2k}`$, where $`b=\min(2k,\min_e b_e)`$. The remaining weight bounds the half-diamond error. This reasoning averages all implemented outcomes. It does not require an experimental flag identifying the ideal component.
 
+## Sharing a link with a collective phase
+
+In the [combined compiler](../science/collective-phase-bridge.md), the table registers also carry a phase determined by their total Hamming weight. With one address bit, the aggregate address and table weight enter one residue. Follow the copy and measurement rules from Watrous §§2.2–2.3 to see why X-basis cleanup preserves coherence across this nonlinear label. The native CNOT count includes any Bell pair created on the link.
+
+For two address bits on a four-module path, compare the weighted cut probe with the six-bit routing protocol. The probe uses the target projector from Chapter 3 and gives the converse through the largest Schmidt weights. The protocol uses a local measurement with overlapping supports and a classical report, then erases the coherent position inside the reported window. Its channel comparison includes all outcomes.
+
 ## Changing the order of classical messages
 
 In the [simultaneous model](../science/simultaneous-exchange.md), each module group must finish its first local instrument before learning the other group's message. On a referenced test input, exactly reproducing the ideal pure state leaves all retained environments uncorrelated with that state. Undoing Bob's correction puts the ideal phases on his reference, while tracing out Alice makes the actual pre-exchange state independent of her input. The proof combines these facts to force blocks between nonproportional phase columns to vanish. The entropy of the resulting uniform column label gives the exact Bell lower bound across the cut.

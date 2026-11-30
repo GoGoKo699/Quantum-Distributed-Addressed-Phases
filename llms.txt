@@ -18,6 +18,8 @@ communication. The data tables are explicit quantum registers at the modules.
 - Run the two Python commands in README.md for finite exact-arithmetic checks.
   Those checks test protocol branches and the discrete identities used in the
   tree frontier. The general bounds are proved in the science pages.
+- science/collective-phase-bridge.md
+  Native-link compilation when the tables also receive the collective phase.
 
 ## Distinctions to preserve
 
